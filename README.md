@@ -1,8 +1,8 @@
 # ETL – Teste Técnico (Pentaho PDI)
 
 ## Requisitos
-- Pentaho Data Integration (Spoon) 10.0
-- Java 21
+- Pentaho Data Integration 9.x
+- Java 11 (LTS) recomendado
 
 ## Como executar
 1. Abra `job_principal.kjb` no Spoon.
